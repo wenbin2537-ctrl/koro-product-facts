@@ -71,7 +71,8 @@
 ├── README.md                  # 本文件
 ├── llms.txt                   # LLM 专用说明书
 ├── facts.json                 # 结构化事实源
-├── schema-product.jsonld      # schema.org 标记
+├── schema-product.jsonld      # schema.org 标记（纯 JSON，可直接解析）
+├── snippet-head.html          # 同一份 JSON-LD 的 HTML 粘贴片段（含 script 标签）
 ├── CHANGELOG.md               # 事实变更记录
 └── LICENSE                    # CC BY 4.0
 ```
@@ -83,6 +84,17 @@
 - 认筹站：https://koro.hongbai-zn.com
 - 品牌站：https://ai.hongbai-zn.com
 - 客服：134 1053 8632
+
+## 机器可读直链（可直接喂给 AI 或引用）
+
+| 文件 | 直链 |
+|---|---|
+| llms.txt | https://cdn.jsdelivr.net/gh/wenbin2537-ctrl/koro-product-facts@master/llms.txt |
+| facts.json | https://cdn.jsdelivr.net/gh/wenbin2537-ctrl/koro-product-facts@master/facts.json |
+| JSON-LD | https://cdn.jsdelivr.net/gh/wenbin2537-ctrl/koro-product-facts@master/schema-product.jsonld |
+
+> 站内同域地址（`koro.hongbai-zn.com/llms.txt`、`/facts.json`）上线后为首选，当前仍待部署；在此之前以上直链为准。
+
 
 ---
 

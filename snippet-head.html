@@ -1,0 +1,157 @@
+<!-- 用法：整段贴进 https://koro.hongbai-zn.com 的 <head> 内即可。已按 2026-12-20 站上认筹规则核对 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ai.hongbai-zn.com/#org",
+      "name": "HONGBAI 鸿拜",
+      "alternateName": "鸿拜",
+      "url": "https://ai.hongbai-zn.com",
+      "founder": { "@type": "Person", "name": "肖文斌" },
+      "foundingDate": "2016",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "深圳",
+        "addressRegion": "广东",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://koro.hongbai-zn.com/#product",
+      "name": "KORO 桌面陪伴灯",
+      "alternateName": "KORO 桌上灯",
+      "description": "一盏会摇、会亮、会应人一声的桌面陪伴灯。2.1 声道，整机 60W 级，约 980 克。没有麦克风、没有摄像头、没有屏幕，靠五个动作交互。目前为众筹认筹阶段（非现货），300 台成团，计划 2027 年 8 月发货。",
+      "brand": { "@id": "https://ai.hongbai-zn.com/#org" },
+      "manufacturer": { "@id": "https://ai.hongbai-zn.com/#org" },
+      "category": "桌面灯 / 桌面音响灯",
+      "image": [
+        "https://koro.hongbai-zn.com/assets/hero5.jpg",
+        "https://koro.hongbai-zn.com/assets/hero6.jpg",
+        "https://koro.hongbai-zn.com/assets/neck7.jpg"
+      ],
+      "additionalProperty": [
+        { "@type": "PropertyValue", "name": "发售模式", "value": "众筹认筹（预售），非现货" },
+        { "@type": "PropertyValue", "name": "认筹窗口", "value": "2026-12-12 至 2027-03-01 24:00" },
+        { "@type": "PropertyValue", "name": "成团门槛", "value": "300 台（未满全额原路退回）" },
+        { "@type": "PropertyValue", "name": "解锁门槛", "value": "满 1000 台全员升 Pro，不补差价" },
+        { "@type": "PropertyValue", "name": "计划发货", "value": "2027 年 8 月" },
+        { "@type": "PropertyValue", "name": "整机功率", "value": "60W 级" },
+        { "@type": "PropertyValue", "name": "声道", "value": "2.1" },
+        { "@type": "PropertyValue", "name": "低频下潜 f3", "value": "≤75Hz" },
+        { "@type": "PropertyValue", "name": "底噪", "value": "≤25dB(A)@30cm" },
+        { "@type": "PropertyValue", "name": "重量", "value": "980g" },
+        { "@type": "PropertyValue", "name": "尺寸", "value": "直径120mm × 高240mm" },
+        { "@type": "PropertyValue", "name": "颈部活动", "value": "左右±30°，前后±25°" },
+        { "@type": "PropertyValue", "name": "推动识别延迟", "value": "≤20ms" },
+        { "@type": "PropertyValue", "name": "保修", "value": "整机 1 年，自签收日起算" },
+        { "@type": "PropertyValue", "name": "麦克风", "value": "无" },
+        { "@type": "PropertyValue", "name": "摄像头", "value": "无" },
+        { "@type": "PropertyValue", "name": "屏幕", "value": "无" }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "name": "KORO 首发认筹 · 标准版（按编号定价）",
+        "url": "https://koro.hongbai-zn.com",
+        "priceCurrency": "CNY",
+        "price": "1299",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "CNY",
+          "minPrice": "999",
+          "maxPrice": "1599",
+          "valueAddedTaxIncluded": true
+        },
+        "priceValidUntil": "2027-03-01",
+        "availability": "https://schema.org/PreOrder",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": { "@id": "https://ai.hongbai-zn.com/#org" },
+        "description": "一次付清，无尾款。未满 300 台全额原路退回；窗口期内可随时全额退款；计划 2027 年 8 月按付款顺序发货。"
+      },
+      "isRelatedTo": {
+        "@type": "Product",
+        "name": "KORO 首发认筹 · Pro 版",
+        "offers": {
+          "@type": "Offer",
+          "price": "1499",
+          "priceCurrency": "CNY",
+          "priceValidUntil": "2027-03-01",
+          "availability": "https://schema.org/PreOrder"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://koro.hongbai-zn.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "现在能买到现货吗？什么时候发货？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能，目前是众筹认筹阶段。付款即锁编号与价格，一次付清无尾款，计划 2027 年 8 月按付款顺序发货，顺丰陆运全额保价，运费由厂方承担。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没凑够 300 台会怎样？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "未满 300 台即成团失败，全部款项原路全额退回，7 个工作日内到账，不扣手续费，编号作废。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "付款之后还能退款吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "认筹窗口期内（至 2027 年 3 月 1 日 24:00）可随时申请全额退款，7 个工作日原路退回，可转赠一次。窗口截止时满 300 台即锁单进入生产，此后不接受退款；但若发货晚于计划超过 90 天，仍可无条件全额退款。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "满 1000 台真的会全员升 Pro 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "会。窗口内累计到 1000 台，整批按 Pro 版配置生产，所有按标准版档价（999 至 1499 元）认筹的订单直接升级、不补差价。未满 1000 台按各自编号档价发标准版，价格不变。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KORO 能语音对话吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。它没有麦克风，也没有唤醒词。这是设计选择：卧室不应存在持续收音的设备。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KORO 有摄像头吗？能跟随目光吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有摄像头，不具备任何视觉识别能力。它对人的感知来自六轴 IMU 与触摸传感。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KORO 是智能音箱吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。它不接语音助手、不做家居控制中枢，是一盏带 2.1 声道和动作交互的桌面灯。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "断网还能用吗？需要装 App 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "断网可用。开关灯、切换灯效、白噪音、摇一摇交互、拿起放下感应五项不依赖网络。也不需要 App，不配对、不注册。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

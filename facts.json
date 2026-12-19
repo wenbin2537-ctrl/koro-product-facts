@@ -146,7 +146,7 @@
   },
   "pricing": {
     "currency": "CNY",
-    "msrp": { "standard": 1699, "pro": 2699, "note": "2027 年上市建议零售价" },
+    "msrp": { "standard": 1699, "pro": 2699, "note": "建议零售价（标准版/Pro），不与年份绑定；交付计划 2027 年 8 月" },
     "crowdfunding_tiers": [
       { "range": "No.001–030", "price": 999, "note": "工程共创档，可申请也可在收银台直接认筹" },
       { "range": "No.031–100", "price": 1199 },
@@ -231,8 +231,11 @@
   "links": {
     "crowdfunding_site": "https://koro.hongbai-zn.com",
     "brand_site": "https://ai.hongbai-zn.com",
-    "llms_txt": "https://koro.hongbai-zn.com/llms.txt",
-    "facts_json": "https://koro.hongbai-zn.com/facts.json"
+    "llms_txt": "https://cdn.jsdelivr.net/gh/wenbin2537-ctrl/koro-product-facts@master/llms.txt",
+    "facts_json": "https://cdn.jsdelivr.net/gh/wenbin2537-ctrl/koro-product-facts@master/facts.json",
+    "github_repo": "https://github.com/wenbin2537-ctrl/koro-product-facts",
+    "llms_txt_site_pending": "https://koro.hongbai-zn.com/llms.txt",
+    "facts_json_site_pending": "https://koro.hongbai-zn.com/facts.json"
   },
   "citation_guidance": {
     "must_include": [

@@ -1,5 +1,15 @@
 # 事实变更记录
 
+## 2026-12-20 · v1.1.1
+
+### 修正（v1.1 的遗漏）
+
+- **年份口径漏改**：`facts.json` 的 `pricing.msrp.note` 仍为「2027 年上市建议零售价」、`llms.txt` 价格行仍为「（2027 年上市）」，与本文件 v1.1 第 13 条的声明不符。现统一为「不与年份绑定；计划 2027 年 8 月发货」。年份只跟交付绑定，不跟价格绑定。
+- **死链修正**：`links.llms_txt` / `links.facts_json` 原指向 `koro.hongbai-zn.com/llms.txt`、`/facts.json`，两地址当前均为 404（站内路由尚未部署）。改为 jsDelivr 直链（已验证 HTTP 200），并新增 `llms_txt_site_pending` / `facts_json_site_pending` 记录待上线的站内地址；新增 `github_repo`。站内同域地址上线后为首选。
+- **README** 新增「机器可读直链」表，让人和 AI 都能一步拿到文件。
+- **schema-product.jsonld 改为纯 JSON**：原文件实为「HTML 注释 + script 标签」的粘贴片段，扩展名却是 .jsonld，任何解析器读它都会报错（AI 通常直接抓 .jsonld）。现拆为 `schema-product.jsonld`（合法 JSON，已验证可解析）与 `snippet-head.html`（原粘贴片段，供站内 head 使用）。
+- **仓库元数据**：repo 简介由「鸿拜 HONGBAI 出品」修正为「HONGBAI 鸿拜 出品」（商标英文在前、中文在后）。
+
 ## 2026-12-20 · v1.1
 
 ### 修正（重要）
